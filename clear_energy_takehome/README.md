@@ -183,9 +183,9 @@ against the OpenAPI spec and mockup intent.
 | Phase | Time |
 |---|---|
 | Planning & architecture | ~30 min |
-| `packages/shared` (types, client, OrderCard, tests) | ~1 hr |
-| Three app screens | ~1 hr |
-| Monorepo wiring (metro config, entry points, SDK 54 upgrade) | ~1 hr |
+| `packages/shared` (types, client, OrderCard, tests) | ~30 min |
+| Three app screens | ~30 min |
+| Monorepo wiring (metro config, entry points, SDK 54 upgrade) | ~30 min |
 | Debugging (firewall, bundler config, localtunnel) | ~45 min |
 | README & polish | ~15 min |
-| **Total** | **~4.5 hrs** |
+| **Total** | **~3 hrs** |
