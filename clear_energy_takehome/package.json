@@ -1,0 +1,20 @@
+{
+  "name": "clear-energy-takehome",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "jest --passWithNoTests",
+    "customer": "npm start --workspace=apps/customer",
+    "driver": "npm start --workspace=apps/driver",
+    "admin": "npm start --workspace=apps/admin-mobile",
+    "type-check": "tsc --build packages/shared apps/customer apps/driver apps/admin-mobile"
+  },
+  "devDependencies": {
+    "babel-plugin-module-resolver": "^5.0.3",
+    "typescript": "~5.9.2"
+  }
+}

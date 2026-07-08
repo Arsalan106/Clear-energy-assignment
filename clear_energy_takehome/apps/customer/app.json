@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "ClearEnergy Customer",
+    "slug": "ce-customer",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F766E"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F766E"
+      },
+      "package": "com.clearenergy.customer"
+    },
+    "extra": {
+      "apiBaseUrl": "http://10.69.60.41:4000"
+    }
+  }
+}
